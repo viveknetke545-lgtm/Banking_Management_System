@@ -8,7 +8,7 @@ public class DatabaseConnection {
 
     private static final String USERNAME = "root";
 
-    private static final String PASSWORD = "vivek@01";
+    private static final String PASSWORD = "vivek**";
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USERNAME, PASSWORD);
